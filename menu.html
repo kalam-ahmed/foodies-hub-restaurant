@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodies Hub</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>Foodies Hub</h2>
+      </div>
+      <div class="search-box">
+        <input type="search" placeholder="search here..." id="search-input" />
+        <button class="search-btn" id="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <a href="index.html"><li>Home</li></a>
+        <a class="active" href="menu.html"><li>Menu</li></a>
+        <a href="contact.html"><li>Contact Us</li></a>
+        <a href="about.html"><li>About Us</li></a>
+      </ul>
+    </header>
+    <section class="menu-section">
+      <div class="filter-box">
+        <button class="filter-btn" onclick="searchProduct('burger')">
+          Burger
+        </button>
+        <button class="filter-btn" onclick="searchProduct('biryani')">
+          Biryani
+        </button>
+        <button class="filter-btn" onclick="searchProduct('Pasta')">
+          Pasta
+        </button>
+        <button class="filter-btn" onclick="searchProduct('pizza')">
+          Pizza
+        </button>
+      </div>
+      <h2>Main Dishes</h2>
+      <div class="menu-grid"></div>
+    </section>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-info">
+          <h3>Foodies Hub</h3>
+          <p>Delicious food & cozy ambience since 2025.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>123 Main Street, City</p>
+          <p>Phone: +91 9876543210</p>
+          <p>Email: info@foodieshub.com</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2025 Foodies Hub. All rights reserved.</p>
+    </footer>
+    <script src="./javascript/hamburder.js"></script>
+    <script src="./javascript/items.js"></script>
+    <script src="./javascript/script.js"></script>
+  </body>
+</html>
